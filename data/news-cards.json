@@ -1,16 +1,16 @@
 {
-  "updated_at": "01 December 2026",
+  "updated_at": "03 December 2026",
   "cards": [
     {
       "type": "news",
-      "category": "Cloud & Infrastructure",
-      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-      "problem": "Service disruptions and cloud costs can affect business continuity and application performance.",
-      "solution": "Monitor availability and costs, document backups and test recovery procedures regularly.",
+      "category": "Cybersecurity",
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "problem": "Businesses need to keep systems, customer data and accounts protected as security risks evolve.",
+      "solution": "Review access controls, update software, maintain backups and create a clear incident-response process.",
       "publisher": "BleepingComputer",
-      "published_at": "01 December 2026",
-      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-      "image_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=80"
+      "published_at": "02 December 2026",
+      "source_url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=80"
     },
     {
       "type": "evergreen",
