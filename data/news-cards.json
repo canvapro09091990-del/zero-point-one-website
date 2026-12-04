@@ -1,16 +1,16 @@
 {
-  "updated_at": "03 December 2026",
+  "updated_at": "04 December 2026",
   "cards": [
     {
       "type": "news",
-      "category": "Cybersecurity",
-      "title": "New TZRat Android malware silently livestreams victims’ screens",
-      "problem": "Businesses need to keep systems, customer data and accounts protected as security risks evolve.",
-      "solution": "Review access controls, update software, maintain backups and create a clear incident-response process.",
-      "publisher": "BleepingComputer",
-      "published_at": "02 December 2026",
-      "source_url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-      "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=80"
+      "category": "Technology & Business",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "problem": "Keeping up with technology changes can make it difficult to decide what deserves attention first.",
+      "solution": "Assess the business impact, validate the source and prioritize changes against measurable goals.",
+      "publisher": "AI News & Artificial Intelligence | TechCrunch",
+      "published_at": "04 December 2026",
+      "source_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "image_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80"
     },
     {
       "type": "evergreen",
