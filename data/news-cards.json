@@ -1,16 +1,16 @@
 {
-  "updated_at": "06 December 2026",
+  "updated_at": "07 December 2026",
   "cards": [
     {
       "type": "news",
-      "category": "Artificial Intelligence",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "problem": "Businesses may struggle to identify where new AI tools can save time without introducing unnecessary risk.",
-      "solution": "Start with one measurable workflow, check data privacy and verify AI-generated results before relying on them.",
+      "category": "Cloud & Infrastructure",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "problem": "Service disruptions and cloud costs can affect business continuity and application performance.",
+      "solution": "Monitor availability and costs, document backups and test recovery procedures regularly.",
       "publisher": "BleepingComputer",
-      "published_at": "05 December 2026",
-      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "image_url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=700&q=80"
+      "published_at": "07 December 2026",
+      "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "image_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=80"
     },
     {
       "type": "evergreen",
