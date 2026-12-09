@@ -1,15 +1,15 @@
 {
-  "updated_at": "08 December 2026",
+  "updated_at": "09 December 2026",
   "cards": [
     {
       "type": "news",
       "category": "Technology & Business",
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
       "problem": "Keeping up with technology changes can make it difficult to decide what deserves attention first.",
       "solution": "Assess the business impact, validate the source and prioritize changes against measurable goals.",
-      "publisher": "The Hacker News",
-      "published_at": "08 December 2026",
-      "source_url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "publisher": "AI News & Artificial Intelligence | TechCrunch",
+      "published_at": "09 December 2026",
+      "source_url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
       "image_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80"
     },
     {
