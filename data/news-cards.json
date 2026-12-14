@@ -1,15 +1,15 @@
 {
-  "updated_at": "13 December 2026",
+  "updated_at": "14 December 2026",
   "cards": [
     {
       "type": "news",
       "category": "Cybersecurity",
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
       "problem": "Businesses need to keep systems, customer data and accounts protected as security risks evolve.",
       "solution": "Review access controls, update software, maintain backups and create a clear incident-response process.",
       "publisher": "The Hacker News",
-      "published_at": "13 December 2026",
-      "source_url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "published_at": "14 December 2026",
+      "source_url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
       "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=80"
     },
     {
