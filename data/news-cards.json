@@ -1,15 +1,15 @@
 {
-  "updated_at": "14 December 2026",
+  "updated_at": "15 December 2026",
   "cards": [
     {
       "type": "news",
       "category": "Cybersecurity",
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "title": "A new kind of cyberattack is targeting coding agents",
       "problem": "Businesses need to keep systems, customer data and accounts protected as security risks evolve.",
       "solution": "Review access controls, update software, maintain backups and create a clear incident-response process.",
-      "publisher": "The Hacker News",
-      "published_at": "14 December 2026",
-      "source_url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "publisher": "AI News & Artificial Intelligence | TechCrunch",
+      "published_at": "15 December 2026",
+      "source_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=80"
     },
     {
