@@ -1,16 +1,16 @@
 {
-  "updated_at": "16 December 2026",
+  "updated_at": "17 December 2026",
   "cards": [
     {
       "type": "news",
-      "category": "Technology & Business",
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "problem": "Keeping up with technology changes can make it difficult to decide what deserves attention first.",
-      "solution": "Assess the business impact, validate the source and prioritize changes against measurable goals.",
+      "category": "Cybersecurity",
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "problem": "Businesses need to keep systems, customer data and accounts protected as security risks evolve.",
+      "solution": "Review access controls, update software, maintain backups and create a clear incident-response process.",
       "publisher": "The Hacker News",
-      "published_at": "16 December 2026",
-      "source_url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "image_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80"
+      "published_at": "17 December 2026",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=80"
     },
     {
       "type": "evergreen",
