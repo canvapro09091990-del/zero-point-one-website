@@ -1,15 +1,15 @@
 {
-  "updated_at": "18 December 2026",
+  "updated_at": "19 December 2026",
   "cards": [
     {
       "type": "news",
       "category": "Cybersecurity",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
       "problem": "Businesses need to keep systems, customer data and accounts protected as security risks evolve.",
       "solution": "Review access controls, update software, maintain backups and create a clear incident-response process.",
       "publisher": "The Hacker News",
-      "published_at": "18 December 2026",
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "published_at": "19 December 2026",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
       "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=80"
     },
     {
