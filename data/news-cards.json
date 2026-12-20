@@ -1,15 +1,15 @@
 {
-  "updated_at": "19 December 2026",
+  "updated_at": "20 December 2026",
   "cards": [
     {
       "type": "news",
       "category": "Cybersecurity",
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "problem": "Businesses need to keep systems, customer data and accounts protected as security risks evolve.",
       "solution": "Review access controls, update software, maintain backups and create a clear incident-response process.",
-      "publisher": "The Hacker News",
+      "publisher": "BleepingComputer",
       "published_at": "19 December 2026",
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source_url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=80"
     },
     {
