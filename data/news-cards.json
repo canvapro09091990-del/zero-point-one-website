@@ -1,16 +1,16 @@
 {
-  "updated_at": "01 January 2027",
+  "updated_at": "02 January 2027",
   "cards": [
     {
       "type": "news",
-      "category": "Technology & Business",
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "problem": "Keeping up with technology changes can make it difficult to decide what deserves attention first.",
-      "solution": "Assess the business impact, validate the source and prioritize changes against measurable goals.",
-      "publisher": "The Hacker News",
+      "category": "Software & Development",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "problem": "Businesses need reliable software that meets user needs and can be maintained as requirements change.",
+      "solution": "Define requirements, test key user journeys and use staged releases with clear ownership.",
+      "publisher": "BleepingComputer",
       "published_at": "01 January 2027",
-      "source_url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "image_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80"
+      "source_url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80"
     },
     {
       "type": "evergreen",
